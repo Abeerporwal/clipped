@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f2ec" />
+    <meta name="description" content="Clipped keeps a searchable clipboard history on your Mac. Find text, links, code, images and files, then bring back the copy you need." />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Clipped — Copy more. Forget nothing." />
+    <meta property="og:description" content="The clipboard your Mac always deserved. A native clipboard history for macOS." />
+    <meta property="og:image" content="assets__screens__history.png" />
+    <meta property="og:url" content="https://abeerporwal.github.io/clipped/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="assets__favicon.png" />
+    <link rel="preload" as="image" href="assets__screens__history.png" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="clipped-demo.css?v=demo-features-5" />
+    <link rel="stylesheet" href="settings.css" />
+    <title>Clipped — Copy more. Forget nothing.</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Clipped",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "macOS 14 or later",
+        "softwareVersion": "4.0.4",
+        "description": "A native macOS clipboard manager with searchable local history, folders, snippets, image OCR and Paste Stack."
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#top" aria-label="Clipped home"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>clipped<span class="brand-period">.</span></span></a>
+      <button class="mobile-nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#playground">Try Clipped</a>
+        <a href="#install">Installation</a>
+        <a href="#settings">Settings</a>
+        <a href="#support">Support</a>
+        <a href="#download">Download</a>
+      </nav>
+      <a class="button button-dark header-download" data-download href="https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg" download>Get Clipped <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main">
+      <section class="hero section-wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Clipped for macOS · Beta <span data-version>4.0.4</span></p>
+          <h1 id="hero-title">Your clipboard<br /><em>history, in reach.</em></h1>
+          <p class="hero-lede">Find your last copy in a local, searchable history. Clipped keeps text, links, code, rich text, images and file references close at hand.</p>
+          <div class="hero-actions">
+            <a class="button button-dark button-large" data-download href="https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg" download>Download Clipped Beta <span aria-hidden="true">↗</span></a>
+            <a class="button button-quiet button-large" href="#playground">Try it yourself <span aria-hidden="true">↓</span></a>
+          </div>
+          <p class="hero-meta"><span>macOS 14 or later</span><span class="meta-dot">·</span><span>Apple silicon + Intel</span><span class="meta-dot">·</span><span>Local by design</span></p>
+        </div>
+        <div class="hero-art reveal" data-reveal-delay="120">
+          <div class="hero-window">
+            <div class="window-topline"><span class="window-lights"><i></i><i></i><i></i></span><span>Clipped · Clipboard History</span><span class="window-status">BETA 04</span></div>
+            <img src="assets__screens__history.png" width="636" height="440" alt="Actual Clipped clipboard history screen showing search, content filters, folders and recent clips." fetchpriority="high" />
+          </div>
+        </div>
+        <a class="scroll-cue" href="#intro"><span>Explore Clipped</span><span aria-hidden="true">↓</span></a>
+      </section>
+
+      <section class="intro-band" id="intro">
+        <div class="section-wrap intro-layout reveal">
+          <p class="eyebrow">A small tool for the things you copy all day</p>
+          <p class="intro-statement">Text. Links. Code. Images. Files.<br /><span>They all have a way back.</span></p>
+        </div>
+      </section>
+
+      <section class="section-wrap features-section section-space" id="features" aria-labelledby="features-title">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow">Clipped 4.0.4 · full-access beta</p><h2 id="features-title">Everything the<br /><em>clipboard keeps.</em></h2></div>
+          <p class="section-aside">The complete feature set, in plain view. New profiles keep up to 1,000 items by default.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-tile feature-tile-wide reveal">
+            <div class="feature-tile-copy"><span class="feature-index">01 · HISTORY</span><h3>Automatic history, up to 1,000 items.</h3><p>Clipped saves new copies while monitoring is on. New profiles start with a 1,000-item limit; existing storage preferences stay in effect.</p></div>
+            <button class="feature-image" type="button" data-gallery="0" aria-label="View the Clipped clipboard history screenshot"><img src="assets__screens__history.png" alt="Actual Clipped library window with sidebar, search, type filters and recent clipboard items." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">02 · CLIP TYPES</span><h3>Keep the kind of copy you made.</h3><p>History supports plain text, links, code, rich text, images and references to files. Original files stay where they are.</p>
+            <ul class="feature-pills" aria-label="Supported clipboard types"><li>Text</li><li>Links</li><li>Code</li><li>Rich text</li><li>Images</li><li>File references</li></ul>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">03 · SMART PASTE</span><h3>Keep formatting, or leave it out.</h3><p>For rich text, choose the original formatting or plain text before preparing the clip.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="1" aria-label="View formatting choices in Clipped"><img src="assets__screens__formatted-text.png" alt="Actual Clipped choices to paste text with or without formatting." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">04 · IMAGE OCR</span><h3>Search text inside images.</h3><p>On-device Apple Vision OCR keeps recognized text searchable. Choose the original image, raw lines or joined paragraphs.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="3" aria-label="View image OCR choices in Clipped"><img src="assets__screens__image-ocr.png" alt="Actual Clipped image preview with paste choices for the image and recognized text." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">05 · PASTE STACK</span><h3>Paste a selected sequence.</h3><p>Select several clips in order, start a stack, then paste through the queue. The progress pill moves; automatic advance is optional and Next is available.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="4" aria-label="View the Clipped Paste Stack"><img src="assets__screens__paste-stack.png" alt="Actual Clipped Paste Stack with selected items in order." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">06 · FOLDERS & SNIPPETS</span><h3>Organize copies for later.</h3><p>Create custom folders, drag clips into them, rename, reorder and customize folders. Deleting a folder keeps its clips. Create named snippets, then edit, rename, reuse and pin them.</p>
+            <div class="feature-illustration folder-illustration" aria-label="Example Clipped folders and a named snippet"><span>▱ &nbsp; Research <b>04</b></span><span>▱ &nbsp; Writing <b>02</b></span><span>⌘ &nbsp; Named snippet <b>PINNED</b></span></div>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">07 · SMART SEARCH</span><h3>Search by the clue you remember.</h3><p>Search clip text, OCR text, snippet names and source apps. Filter by app, date, type, folder or pinned status.</p>
+            <div class="feature-illustration search-illustration"><code>from:Safari type:link</code><code>folder:"Research" pinned:true</code><code>date:today</code></div>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">08 · QUICK PASTE</span><h3>Prepare a visible clip with ⌘1–⌘9.</h3><p>Use a number shortcut for one of the first nine visible results, then press ⌘V in the destination app. This prepares the clip; it does not send it anywhere.</p>
+            <div class="feature-keys" aria-label="Quick Paste keyboard shortcuts"><kbd>⌘</kbd><kbd>1</kbd><span>through</span><kbd>9</kbd></div>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">09 · FILE ACTIONS</span><h3>Work with the original file.</h3><p>Right-click a file reference to Open File, Show in Finder, Copy File Path or Copy File.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="5" aria-label="View file references in Clipped"><img src="assets__screens__sources.png" alt="Actual Clipped history with a Finder file reference, source app and image item." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">10 · CLIP ACTIONS</span><h3>Preview, pin, duplicate or delete.</h3><p>Expand a clip to inspect it. Pin useful items, duplicate a clip, or remove it from history with the available controls.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="2" aria-label="View a rich clip preview in Clipped"><img src="assets__screens__rich-preview.png" alt="Actual Clipped expanded rich text preview with clip actions." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">11 · PRIVACY</span><h3>Local controls for local history.</h3><p>History stays on your Mac. Pause monitoring, exclude apps and optionally check common sensitive-text patterns. Detection is heuristic and can miss secrets or flag ordinary text.</p>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">12 · SETTINGS</span><h3>Choose how Clipped fits your Mac.</h3><p>System, light or dark appearance; Liquid Glass where supported; menu bar access; launch at login; storage limits; and a configurable ⌥⌘V history shortcut.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="6" aria-label="View Clipped settings"><img src="assets__screens__settings.png" alt="Actual Clipped settings with appearance, launch, menu bar, shortcut and storage controls." loading="lazy" /></button>
+          </article>
+          <article class="feature-tile reveal">
+            <span class="feature-index">13 · ONBOARDING & ACCESS</span><h3>Guidance before optional permissions.</h3><p>Welcome and permissions screens explain setup. Accessibility can enable direct paste in supported apps; Input Monitoring can help Paste Stack auto-advance. macOS clipboard access prompts may appear because capture needs clipboard access.</p>
+            <button class="feature-image feature-image-short" type="button" data-gallery="7" aria-label="View Clipped permission guidance"><img src="assets__screens__permissions.png" alt="Actual Clipped setup screen explaining clipboard, Accessibility and Input Monitoring access." loading="lazy" /></button>
+          </article>
+        </div>
+      </section>
+
+      <section class="playground-section section-space" id="playground" aria-labelledby="playground-title">
+        <div class="section-wrap">
+          <div class="section-heading playground-heading reveal">
+            <div>
+              <p class="eyebrow">Try Clipped</p>
+              <h2 id="playground-title">A small, working<br /><em>browser demo.</em></h2>
+            </div>
+            <div class="playground-intro">
+              <p>Click a clip to preview it, then prepare it and paste into the sample destination. Right-click or touch and hold a row for more actions.</p>
+              <span class="demo-label"><i></i> Sample data · local to this browser</span>
+            </div>
+          </div>
+
+          <div class="cd-demo" id="clipped-playground">
+            <div class="cd-stage">
+              <div class="cd-window" id="clip-demo" tabindex="-1" aria-label="Clipped clipboard history simulation">
+                <aside class="cd-sidebar" id="demo-sidebar" aria-label="Library">
+                  <div class="cd-library-header">
+                    <b>Library</b>
+                    <button class="cd-icon-button" type="button" id="new-snippet" aria-label="Create snippet" title="Create snippet"><span data-clip-symbol="compose"></span></button>
+                  </div>
+                  <button class="cd-library-item" type="button" id="demo-all" aria-pressed="true">
+                    <span data-clip-symbol="tray"></span><span>All Clips</span><small id="all-count"></small>
+                  </button>
+                  <button class="cd-library-item" type="button" id="demo-snippets" aria-pressed="false">
+                    <span data-clip-symbol="snippets"></span><span>Snippets</span><small id="snippet-count"></small>
+                  </button>
+                  <div class="cd-library-divider"></div>
+                  <div class="cd-folders-header">
+                    <b>Folders</b>
+                    <button class="cd-icon-button" type="button" id="new-folder" aria-label="Create folder" title="Create folder"><span data-clip-symbol="plus"></span></button>
+                  </div>
+                  <div class="cd-folders" id="demo-folders"></div>
+                  <p class="cd-sidebar-hint">⌘-click to select<br />several clips.</p>
+                </aside>
+
+                <div class="cd-history">
+                  <div class="cd-toolbar">
+                    <div class="cd-greeting"><img src="assets__favicon.png" alt="" width="28" height="28" /><b id="demo-greeting">Hi, Grace</b></div>
+                    <span class="cd-window-grip" id="demo-window-grip" aria-hidden="true"></span>
+                    <div class="cd-tools">
+                      <button class="cd-icon-button" type="button" id="sidebar-toggle" aria-label="Hide folders and snippets" aria-expanded="true" aria-controls="demo-sidebar" title="Hide folders and snippets"><span data-clip-symbol="sidebar"></span></button>
+                      <button class="cd-icon-button" type="button" id="stack-toggle" aria-label="Paste Stack" aria-pressed="false" title="Paste Stack"><span data-clip-symbol="stack"></span></button>
+                      <button class="cd-icon-button" type="button" id="monitor-toggle" aria-label="Pause monitoring" title="Pause monitoring"><span data-clip-symbol="pause"></span></button>
+                      <button class="cd-icon-button" type="button" id="demo-settings" aria-label="Settings" title="Settings"><span data-clip-symbol="gear"></span></button>
+                      <span class="cd-tool-divider"></span>
+                      <button class="cd-icon-button" type="button" id="demo-close" aria-label="Close history" title="Close history"><span data-clip-symbol="close"></span></button>
+                    </div>
+                  </div>
+                  <div class="cd-stack-controls" id="demo-stack-controls" hidden>
+                    <span id="stack-selection-count"></span>
+                    <div>
+                      <button class="cd-small-button" type="button" id="stack-move" aria-haspopup="menu" hidden>Move to Folder <span class="cd-stack-caret"><span data-clip-symbol="chevron"></span></span></button>
+                      <button class="cd-small-button" type="button" id="stack-start" disabled>Start Stack</button>
+                      <button class="cd-small-button" type="button" id="stack-clear">Clear Stack</button>
+                      <button class="cd-icon-button cd-trash cd-stack-delete" type="button" id="stack-delete" aria-label="Delete selected clips" title="Delete selected clips" disabled><span data-clip-symbol="trash"></span></button>
+                    </div>
+                  </div>
+                  <div class="cd-search-and-filters" id="demo-filters-wrap">
+                    <div class="cd-search">
+                      <label for="demo-search" class="cd-search-icon" aria-label="Search clipboard"><span data-clip-symbol="search"></span></label>
+                      <input id="demo-search" type="search" placeholder="Search clipboard" spellcheck="false" autocomplete="off" aria-label="Search clipboard" />
+                      <button class="cd-scope" type="button" id="demo-scope" title="Show all clips" hidden></button>
+                      <span class="cd-search-hint" id="demo-search-hint" aria-hidden="true">⌘F</span>
+                      <button class="cd-icon-button cd-clear-search" type="button" id="demo-clear-search" title="Clear search" aria-label="Clear search" hidden><span data-clip-symbol="clear"></span></button>
+                    </div>
+                    <div class="cd-filters" id="demo-filters" role="group" aria-label="Filter clips">
+                      <button type="button" data-filter="All" aria-pressed="true">All</button>
+                      <button type="button" data-filter="Text" aria-pressed="false">Text</button>
+                      <button type="button" data-filter="Links" aria-pressed="false">Links</button>
+                      <button type="button" data-filter="Code" aria-pressed="false">Code</button>
+                      <button type="button" data-filter="Images" aria-pressed="false">Images</button>
+                      <button type="button" data-filter="Files" aria-pressed="false">Files</button>
+                      <button type="button" data-filter="Pinned" aria-pressed="false">Pinned</button>
+                    </div>
+                  </div>
+                  <button class="cd-paused" id="demo-resume" type="button" hidden>Monitoring paused · Resume</button>
+                  <div class="cd-image-bar" id="demo-image-bar" hidden><span data-clip-symbol="ocr"></span><b>Images</b><span title="macOS screen capture shortcut">⌃⇧⌘4&nbsp; Copy selection</span></div>
+                  <div class="cd-list" id="demo-list" role="list" aria-label="Clipboard clips"></div>
+                  <div class="cd-empty" id="demo-empty" hidden>
+                    <span data-clip-symbol="tray"></span><b id="demo-empty-title"></b><p id="demo-empty-message"></p>
+                  </div>
+                  <div class="cd-history-footer" id="demo-history-footer">
+                    <span>↑ ↓&nbsp; Navigate</span><span>↩&nbsp; Prepare</span>
+                    <button type="button" id="demo-quick-paste" aria-haspopup="menu" title="Quick Paste one of the first nine results">⌘1–9&nbsp; Quick Paste</button>
+                    <span>esc&nbsp; Close</span>
+                  </div>
+                  <div class="cd-choices" id="demo-choices" aria-label="Paste choices" role="group" hidden></div>
+                </div>
+                <button class="cd-sidebar-scrim" id="demo-sidebar-scrim" type="button" aria-label="Dismiss library" hidden></button>
+              </div>
+
+              <button class="cd-reopen" id="demo-open" type="button" hidden>
+                <img src="assets__favicon.png" alt="" width="24" height="24" /><b>Open Clipped</b><span id="demo-reopen-shortcut">⌥⌘V</span>
+              </button>
+            </div>
+
+            <section class="cd-stack-pill" id="demo-stack-panel" aria-label="Paste Stack progress" hidden>
+              <div class="cd-stack-pill-row">
+                <span class="cd-stack-grip" id="demo-stack-grip" aria-hidden="true">⠿</span>
+                <b id="stack-progress-label"></b>
+                <span class="cd-stack-current" id="stack-current"></span>
+                <button class="cd-small-button" type="button" id="stack-next">Next</button>
+                <button class="cd-pill-cancel" type="button" id="stack-cancel">Cancel</button>
+              </div>
+              <div class="cd-stack-progress" id="stack-progress" role="progressbar" aria-label="Clips pasted"><span id="stack-progress-fill"></span></div>
+            </section>
+
+            <section class="cd-destination" aria-labelledby="demo-destination-title">
+              <div class="cd-destination-head">
+                <h3 id="demo-destination-title"><label for="demo-destination">Sample destination</label></h3>
+                <div>
+                  <button class="cd-secondary-action" type="button" id="demo-copy-sample" hidden title="Write the prepared sample text to your browser clipboard">Copy sample</button>
+                  <button class="button button-dark" id="paste-prepared" type="button" disabled>Paste prepared clip</button>
+                </div>
+              </div>
+              <textarea id="demo-destination" rows="3" placeholder="Prepare a clip in Clipped, then press ⌘V here or click Paste prepared clip."></textarea>
+              <div class="cd-destination-object" id="demo-destination-object" hidden></div>
+              <p class="cd-status" id="demo-live" role="status">Pasting here uses the demo’s sample clipboard.</p>
+              <details class="cd-sample-details">
+                <summary>Add a sample clip</summary>
+                <form id="demo-add-form">
+                  <label class="visually-hidden" for="demo-add-input">Sample text</label>
+                  <input id="demo-add-input" maxlength="600" placeholder="Type sample text" autocomplete="off" />
+                  <button class="cd-secondary-action" type="submit">Add</button>
+                </form>
+              </details>
+            </section>
+
+            <div class="cd-menu" id="demo-context-menu" role="menu" aria-label="Clip actions" hidden></div>
+
+            <dialog class="cd-sheet" id="folder-dialog" aria-labelledby="folder-dialog-title">
+              <form id="folder-form">
+                <h3 id="folder-dialog-title">Folder</h3>
+                <label class="visually-hidden" for="folder-name">Folder name</label>
+                <input id="folder-name" autofocus maxlength="36" placeholder="Name" required />
+                <div class="cd-folder-icons" id="folder-icon-options" role="group" aria-label="Folder icon"></div>
+                <label class="cd-field-row" for="folder-color">Color
+                  <select id="folder-color">
+                    <option>Default</option><option>Blue</option><option>Mint</option><option>Orange</option><option>Purple</option><option>Pink</option>
+                  </select>
+                </label>
+                <p class="cd-field-error" id="folder-error" role="alert"></p>
+                <div class="cd-sheet-actions">
+                  <button class="cd-small-button" type="button" data-dismiss-sheet>Cancel</button>
+                  <button class="cd-small-button cd-primary" type="submit">Save</button>
+                </div>
+              </form>
+            </dialog>
+
+            <dialog class="cd-sheet" id="snippet-dialog" aria-labelledby="snippet-dialog-title">
+              <form id="snippet-form">
+                <h3 id="snippet-dialog-title">Snippet</h3>
+                <label class="visually-hidden" for="snippet-name">Snippet name</label>
+                <input id="snippet-name" autofocus maxlength="80" placeholder="Name" required />
+                <label class="visually-hidden" for="snippet-content">Snippet content</label>
+                <textarea id="snippet-content" rows="5" maxlength="4000" required></textarea>
+                <p class="cd-sheet-note" id="snippet-note">Snippets stay until you delete them.</p>
+                <p class="cd-field-error" id="snippet-error" role="alert"></p>
+                <div class="cd-sheet-actions">
+                  <button class="cd-small-button" type="button" data-dismiss-sheet>Cancel</button>
+                  <button class="cd-small-button cd-primary" type="submit">Save</button>
+                </div>
+              </form>
+            </dialog>
+
+            <dialog class="cd-sheet" id="confirm-dialog" aria-labelledby="confirm-title" aria-describedby="confirm-note">
+              <form id="confirm-form">
+                <h3 id="confirm-title"></h3>
+                <p class="cd-sheet-note" id="confirm-note"></p>
+                <div class="cd-sheet-actions">
+                  <button class="cd-small-button" type="button" data-dismiss-sheet>Cancel</button>
+                  <button class="cd-small-button cd-danger-button" type="submit" id="confirm-action">Delete</button>
+                </div>
+              </form>
+            </dialog>
+
+            <dialog class="cd-sheet cd-settings-window" id="settings-dialog" aria-labelledby="demo-settings-title">
+              <h3 class="visually-hidden" id="demo-settings-title">Clipped Settings</h3>
+              <div class="cd-settings-top">
+                <button class="cd-small-button" type="button" id="demo-settings-back" data-dismiss-sheet><span aria-hidden="true">‹&nbsp;</span>Back to Clips</button>
+                <span></span>
+                <button class="cd-small-button" type="button" id="demo-change-name">Change Name…</button>
+                <button class="cd-small-button" type="button" id="demo-factory-reset">Factory Reset…</button>
+              </div>
+              <div class="cd-settings-tabs" role="tablist" aria-label="Clipped settings tabs">
+                <button type="button" role="tab" id="cd-tab-general" data-settings-tab="general" aria-selected="true" aria-controls="cd-page-general">General</button>
+                <button type="button" role="tab" id="cd-tab-appearance" data-settings-tab="appearance" aria-selected="false" aria-controls="cd-page-appearance" tabindex="-1">Appearance</button>
+                <button type="button" role="tab" id="cd-tab-shortcuts" data-settings-tab="shortcuts" aria-selected="false" aria-controls="cd-page-shortcuts" tabindex="-1">Shortcuts</button>
+                <button type="button" role="tab" id="cd-tab-storage" data-settings-tab="storage" aria-selected="false" aria-controls="cd-page-storage" tabindex="-1">Storage</button>
+                <button type="button" role="tab" id="cd-tab-privacy" data-settings-tab="privacy" aria-selected="false" aria-controls="cd-page-privacy" tabindex="-1">Privacy</button>
+                <button type="button" role="tab" id="cd-tab-about" data-settings-tab="about" aria-selected="false" aria-controls="cd-page-about" tabindex="-1">About</button>
+              </div>
+
+              <div class="cd-settings-pages">
+                <section class="cd-settings-page" role="tabpanel" id="cd-page-general" aria-labelledby="cd-tab-general" tabindex="0">
+                  <div class="cd-settings-group">
+                    <div class="cd-setting-line"><button class="cd-small-button" type="button" id="demo-replay-welcome">Replay Welcome &amp; Permissions</button></div>
+                    <label class="cd-setting-line"><span>Launch at login</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="login" /></label>
+                    <label class="cd-setting-line"><span>Monitor clipboard</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="monitor" /></label>
+                    <label class="cd-setting-line"><span>Use the destination’s Paste command when permitted</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="automaticPaste" /></label>
+                    <label class="cd-setting-line"><span>Show in Dock and ⌘Tab</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="dock" /></label>
+                    <label class="cd-setting-line" id="demo-setting-menu-row"><span>Show in menu bar</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="menuBar" /></label>
+                  </div>
+                  <div class="cd-settings-group">
+                    <label class="cd-setting-check"><input type="checkbox" data-demo-pref="joinOcr" /><span>Ignore line breaks in OCR text</span></label>
+                    <p class="cd-setting-caption">Joins wrapped lines in recognized text while keeping paragraph breaks.</p>
+                  </div>
+                  <h4>Access</h4>
+                  <div class="cd-settings-group">
+                    <div class="cd-setting-access">
+                      <div class="cd-setting-access-head"><b>Clipboard</b><span id="demo-access-clipboard"></span><button class="cd-small-button" type="button" data-mock-permission="clipboard" aria-label="Open sample clipboard settings">Open</button></div>
+                      <p>Choose Allow in Paste from Other Apps for the sample capture.</p>
+                      <button class="cd-small-button" type="button" id="demo-check-clipboard">Check clipboard and save current copy</button>
+                    </div>
+                    <div class="cd-setting-access">
+                      <div class="cd-setting-access-head"><b>Accessibility</b><span id="demo-access-accessibility"></span><button class="cd-small-button" type="button" data-mock-permission="accessibility" aria-label="Open sample Accessibility settings">Open</button></div>
+                      <p>Optional. This lets the demo paste a selected clip into the sample destination when direct paste is on.</p>
+                    </div>
+                    <div class="cd-setting-access">
+                      <div class="cd-setting-access-head"><b>Input Monitoring</b><span id="demo-access-input"></span><button class="cd-small-button" type="button" data-mock-permission="inputMonitoring" aria-label="Open sample Input Monitoring settings">Open</button></div>
+                      <p>Optional. When off in the demo, use Next after each sample paste in Paste Stack.</p>
+                    </div>
+                  </div>
+                </section>
+
+                <section class="cd-settings-page" role="tabpanel" id="cd-page-appearance" aria-labelledby="cd-tab-appearance" tabindex="0" hidden>
+                  <div class="cd-settings-group">
+                    <label class="cd-setting-line"><span>First Name</span><input type="text" id="demo-setting-name" maxlength="32" placeholder="Optional" autocomplete="off" /></label>
+                    <div class="cd-setting-line">
+                      <span>Appearance</span>
+                      <div class="cd-appearance" role="group" aria-label="Appearance">
+                        <button type="button" data-appearance="system">System</button><button type="button" data-appearance="light">Light</button><button type="button" data-appearance="dark">Dark</button>
+                      </div>
+                    </div>
+                    <label class="cd-setting-line"><span>Liquid Glass</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="glass" /></label>
+                    <label class="cd-setting-line"><span>Panel size</span><select id="demo-setting-size" data-demo-pref="size"><option value="small">Small</option><option value="medium">Medium</option><option value="large">Large</option></select></label>
+                    <label class="cd-setting-line"><span>Remember dragged position on each display</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="rememberPosition" /></label>
+                    <label class="cd-setting-line"><span>Compact rows</span><input class="cd-switch" type="checkbox" role="switch" data-demo-pref="compact" /></label>
+                  </div>
+                </section>
+
+                <section class="cd-settings-page" role="tabpanel" id="cd-page-shortcuts" aria-labelledby="cd-tab-shortcuts" tabindex="0" hidden>
+                  <h4>Global shortcut</h4>
+                  <div class="cd-settings-group">
+                    <label class="cd-setting-line"><span>Modifiers</span><select id="demo-shortcut-modifiers"><option value="option-command">⌥⌘</option><option value="control-command">⌃⌘</option><option value="control-shift">⌃⇧</option><option value="option-shift-command">⌥⇧⌘</option><option value="control-option-command">⌃⌥⌘</option></select></label>
+                    <label class="cd-setting-line"><span>Key</span><select id="demo-shortcut-key"></select></label>
+                    <div class="cd-setting-line cd-setting-actions"><button type="button" class="cd-small-button" id="demo-shortcut-default">Restore default</button><button type="button" class="cd-small-button" id="demo-shortcut-apply">Apply shortcut</button></div>
+                    <p class="cd-setting-line cd-current-shortcut">Current demo shortcut&nbsp; <b id="demo-shortcut-current"></b></p>
+                  </div>
+                  <div class="cd-settings-group cd-shortcut-reference">
+                    <p>↑ ↓ Navigate &nbsp; ↩ Use clip &nbsp; esc Close<br />⌘F Search &nbsp; ⌘C Copy selected clip &nbsp; ⌘V Use clip<br />⌘1–9 Prepare visible clip &nbsp; Tab / ⇧Tab Cycle formats<br />⌘-click Select in order &nbsp; ← → Switch formats<br />⌘⌫ Delete selected clips &nbsp; ↩ Confirm deletion &nbsp; esc Cancel</p>
+                    <p class="cd-setting-caption">The configured shortcut acts while the browser demo has focus.</p>
+                  </div>
+                </section>
+
+                <section class="cd-settings-page" role="tabpanel" id="cd-page-storage" aria-labelledby="cd-tab-storage" tabindex="0" hidden>
+                  <h4>History limits</h4>
+                  <div class="cd-settings-group">
+                    <label class="cd-setting-line"><span>Unpinned entries</span><select data-demo-pref="limit" id="demo-setting-limit"><option>25</option><option>50</option><option>100</option><option>200</option><option>500</option><option>1000</option></select></label>
+                    <label class="cd-setting-line"><span>Keep unused clips</span><select data-demo-pref="days" id="demo-setting-days"><option value="1">1 day</option><option value="7">7 days</option><option value="14">14 days</option><option value="30">30 days</option><option value="90">90 days</option><option value="365">365 days</option><option value="0">Forever</option></select></label>
+                    <label class="cd-setting-line"><span>Clipboard payload</span><select data-demo-pref="mb" id="demo-setting-mb"><option value="32">32 MB</option><option value="64">64 MB</option><option value="128">128 MB</option><option value="256">256 MB</option><option value="512">512 MB</option></select></label>
+                    <p class="cd-setting-caption">Lower limits can remove older clips. Pins and snippets are protected from expiration. All items count toward 1,000. Maximum 32 MB per copy.</p>
+                  </div>
+                  <div class="cd-settings-group">
+                    <p class="cd-setting-line" id="demo-storage-total"></p>
+                    <div class="cd-setting-line"><button type="button" class="cd-small-button" data-demo-clear="unpinned">Clear unpinned history…</button></div>
+                    <div class="cd-setting-line"><button type="button" class="cd-small-button" data-demo-clear="all">Clear all history and clipboard…</button></div>
+                  </div>
+                </section>
+
+                <section class="cd-settings-page" role="tabpanel" id="cd-page-privacy" aria-labelledby="cd-tab-privacy" tabindex="0" hidden>
+                  <div class="cd-settings-group">
+                    <label class="cd-setting-line"><span>Monitor clipboard</span><input type="checkbox" role="switch" class="cd-switch" data-demo-pref="monitor" /></label>
+                    <label class="cd-setting-line"><span>Skip likely API keys and passwords</span><input type="checkbox" role="switch" class="cd-switch" data-demo-pref="skipSecrets" /></label>
+                    <p class="cd-setting-caption">Checks new sample text. Real secret detection can miss sensitive text or skip ordinary text.</p>
+                  </div>
+                  <h4>Excluded applications</h4>
+                  <div class="cd-settings-group">
+                    <p class="cd-setting-caption">Clipped checks source applications before it saves a copy. Try excluding a sample source below.</p>
+                    <div id="demo-excluded-apps"></div>
+                    <div class="cd-setting-line"><button class="cd-small-button" type="button" id="demo-add-excluded">Add application…</button></div>
+                  </div>
+                  <div class="cd-settings-group">
+                    <p class="cd-setting-caption">Clipped stores its desktop history locally with owner-only permissions.</p>
+                    <div class="cd-setting-line"><button type="button" class="cd-small-button" data-demo-clear="all">Delete all clips and empty clipboard…</button></div>
+                  </div>
+                </section>
+
+                <section class="cd-settings-page cd-settings-about" role="tabpanel" id="cd-page-about" aria-labelledby="cd-tab-about" tabindex="0" hidden>
+                  <img src="assets__favicon.png" width="96" height="96" alt="" />
+                  <h4>Clipped 4.0.4</h4>
+                  <p>Everything you copy. One shortcut away.</p>
+                  <p class="cd-setting-caption">Built with Swift, SwiftUI and AppKit. The desktop app stores your history locally.</p>
+                </section>
+              </div>
+
+              <div class="cd-settings-bottom">
+                <p id="demo-settings-status" role="status">Browser demo · Changes apply only to sample settings.</p>
+                <button class="cd-small-button" type="button" id="demo-reset">Restore sample data…</button>
+              </div>
+            </dialog>
+
+            <dialog class="cd-sheet" id="demo-settings-action" aria-labelledby="demo-settings-action-title">
+              <form id="demo-settings-action-form">
+                <h3 id="demo-settings-action-title"></h3>
+                <div id="demo-settings-action-content"></div>
+                <div class="cd-sheet-actions">
+                  <button class="cd-small-button" type="button" data-dismiss-sheet>Cancel</button>
+                  <button class="cd-small-button cd-primary" type="submit" id="demo-settings-action-save">Save sample setting</button>
+                </div>
+              </form>
+            </dialog>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-section section-space" id="how-it-works" aria-labelledby="how-title">
+        <div class="section-wrap">
+          <div class="section-heading reveal"><div><p class="eyebrow">How it works</p><h2 id="how-title">Three small<br /><em>moves.</em></h2></div><p class="section-aside">Clipped sits quietly in the background until you call up something you copied before.</p></div>
+          <div class="steps-grid">
+            <article class="how-step reveal"><span class="step-number">01</span><div class="step-icon copy-icon" aria-hidden="true"><span>⌘C</span><span>⌘C</span><span>⌘C</span></div><h3>Copy something.</h3><p>Text, a link, a code fragment, an image, or a file reference.</p></article>
+            <article class="how-step reveal" data-reveal-delay="80"><span class="step-number">02</span><div class="step-icon key-icon" aria-hidden="true"><kbd>⌥</kbd><kbd>⌘</kbd><kbd>V</kbd></div><h3>Open Clipped.</h3><p>Use the shortcut or menu bar icon to search your local history.</p></article>
+            <article class="how-step reveal" data-reveal-delay="160"><span class="step-number">03</span><div class="step-icon paste-icon" aria-hidden="true"><span>Paste</span><b>↗</b></div><h3>Prepare and paste.</h3><p>Choose a clip, then paste it into your destination. Direct paste is optional.</p></article>
+          </div>
+          <div class="for-everyone reveal"><span class="eyebrow">Fits into the work you already do</span><div class="use-list"><span><b>Developers</b><small>Code and terminal snippets</small></span><span><b>Students</b><small>Research, citations, notes</small></span><span><b>Writers</b><small>Lines worth keeping</small></span><span><b>Designers</b><small>Image references and copy</small></span><span><b>Everyday Mac users</b><small>Those little things you copied</small></span></div></div>
+        </div>
+      </section>
+
+      <section class="gallery-section section-space" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-wrap">
+          <div class="section-heading reveal"><div><p class="eyebrow">Inside the app</p><h2 id="gallery-title">A closer<br /><em>look around.</em></h2></div><p class="section-aside">These are real Clipped v4.0.0 screens captured with isolated sample data. No personal clipboard history is shown.</p></div>
+          <div class="gallery-grid" id="gallery-grid">
+            <button class="gallery-card gallery-large reveal" type="button" data-gallery="0"><span class="gallery-image"><img src="assets__screens__history.png" alt="Clipped clipboard history window with a sidebar, search, categories and recent clips." loading="lazy" /></span><span class="gallery-caption"><b>History</b><small>Search and return to a previous copy</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="1"><span class="gallery-image"><img src="assets__screens__formatted-text.png" alt="Formatted and plain text paste choices in Clipped." loading="lazy" /></span><span class="gallery-caption"><b>Format choices</b><small>Keep formatting or paste plain text</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="2"><span class="gallery-image"><img src="assets__screens__rich-preview.png" alt="Rich text preview with heading, bold, italic, color, bullets and a link." loading="lazy" /></span><span class="gallery-caption"><b>Rich preview</b><small>See the original formatting</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="3"><span class="gallery-image"><img src="assets__screens__image-ocr.png" alt="Image clip with Paste Image and OCR text choices." loading="lazy" /></span><span class="gallery-caption"><b>Image and OCR</b><small>Choose the image or recognized text</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="4"><span class="gallery-image"><img src="assets__screens__paste-stack.png" alt="Paste Stack selection with clips numbered in order." loading="lazy" /></span><span class="gallery-caption"><b>Paste Stack</b><small>Move through several clips in order</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card gallery-pill reveal" type="button" data-gallery="11"><span class="gallery-image"><img src="assets__screens__stack-auto.png" alt="Movable Paste Stack progress pill showing the current item, paste shortcut and next entry." loading="lazy" /></span><span class="gallery-caption"><b>Stack progress</b><small>Follow the queue as you paste</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="5"><span class="gallery-image"><img src="assets__screens__sources.png" alt="History entries showing source applications and different clipboard types." loading="lazy" /></span><span class="gallery-caption"><b>Sources and types</b><small>See the kind of item you saved</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="6"><span class="gallery-image"><img src="assets__screens__settings.png" alt="Clipped General settings including Change Name, Factory Reset, monitoring, menu bar, OCR and access status." loading="lazy" /></span><span class="gallery-caption"><b>Settings</b><small>Name, reset, history and access</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card reveal" type="button" data-gallery="7"><span class="gallery-image"><img src="assets__screens__permissions.png" alt="Clipped onboarding permission overview for Clipboard, Accessibility and Input Monitoring." loading="lazy" /></span><span class="gallery-caption"><b>Permissions</b><small>See what each permission is for</small><span aria-hidden="true">↗</span></span></button>
+            <button class="gallery-card gallery-theme reveal" type="button" data-gallery="8"><span class="theme-pair"><img src="assets__screens__light-preview.png" alt="Light appearance preview" loading="lazy" /><img src="assets__screens__dark-preview.png" alt="Dark appearance preview" loading="lazy" /></span><span class="gallery-caption"><b>Light and dark</b><small>Choose the appearance you prefer</small><span aria-hidden="true">↗</span></span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="privacy-section section-space" id="privacy" aria-labelledby="privacy-title">
+        <div class="section-wrap privacy-layout">
+          <div class="privacy-title reveal"><p class="eyebrow">Privacy, in plain words</p><h2 id="privacy-title">Your history<br /><em>stays on your Mac.</em></h2><p class="privacy-lede">Clipped does not need an account or a network service to keep a local clipboard history.</p><a class="button button-light" href="#support">Privacy questions <span aria-hidden="true">↗</span></a></div>
+          <div class="privacy-details reveal" data-reveal-delay="100">
+            <article><span class="privacy-number">01</span><div><h3>What it stores</h3><p>Copies can include text, rich text, links, code, image data, file references, source names and image-recognized text. Source attribution is best-effort and can reflect a fast app switch. Monitoring can be paused. Clipped skips recognized concealed and transient copy types and configured exclusions.</p></div></article>
+            <article><span class="privacy-number">02</span><div><h3>Where it lives</h3><p>History is stored at <code>~/Library/Application Support/local.clipboard.clip</code> with owner-only file permissions. Other software running as your Mac user may still be able to read it.</p></div></article>
+            <article><span class="privacy-number">03</span><div><h3>Secret detection has limits</h3><p>Optional local text checks look for common password, token and API-key patterns. They can miss secrets, including secrets in images, or skip ordinary text. Pause monitoring before copying confidential material.</p></div></article>
+            <article><span class="privacy-number">04</span><div><h3>Remove stored data</h3><p>Use Settings → Storage to clear unpinned or all history. Deleting an item also empties the Mac clipboard when it still contains that matching clip; Clear All empties it. Factory Reset removes clips, folders, snippets and settings. Removing the app alone is not the documented data-removal path.</p></div></article>
+          </div>
+        </div>
+        <div class="section-wrap privacy-footnote"><span class="eyebrow">And this website?</span><p>The Support email link opens your mail app addressed to Clipped. The website does not collect or submit your email address. The interactive demo uses sample data in your browser. Added text is saved to this browser’s local storage. The site never reads the system clipboard; the Copy sample button writes only after you click it.</p></div>
+      </section>
+
+      <section class="install-section section-space" id="install" aria-labelledby="install-title">
+        <div class="section-wrap">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">INSTALLATION · MACOS 14 OR LATER</p><h2 id="install-title">How to install<br /><em>Clipped.</em></h2></div>
+            <p class="section-aside">The beta is a universal app for Apple silicon and Intel. Intel execution has not been verified.</p>
+          </div>
+          <ol class="install-guide reveal">
+            <li><span class="install-number">01</span><div><h3>Download the current Clipped Beta DMG.</h3><p><a data-download href="https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg" download>Download Clipped-4.0.4.dmg <span aria-hidden="true">↗</span></a> and wait for the disk image to finish downloading.</p></div></li>
+            <li><span class="install-number">02</span><div><h3>Open the downloaded disk image.</h3><p>In Downloads, double-click <code>Clipped-4.0.4.dmg</code>. Finder mounts it and shows Clipped with an Applications shortcut.</p></div></li>
+            <li><span class="install-number">03</span><div><h3>Drag Clipped into Applications.</h3><p>Drop the Clipped app onto the Applications shortcut in the mounted window. Wait for the copy to finish before opening it.</p></div></li>
+            <li><span class="install-number">04</span><div><h3>Open Clipped from Applications and finish Welcome.</h3><p>New profiles can choose a name and appearance. Existing profiles can use Settings → General → Replay Welcome &amp; Permissions. The practice screen uses sample data and leaves your clipboard unchanged.</p></div></li>
+            <li class="install-caution"><span class="install-number">05</span><div><h3>Read the macOS security prompt carefully.</h3><p>This beta is locally ad-hoc signed; it is not Developer ID signed or notarized. macOS may warn or prevent it from opening. Do not disable Gatekeeper or system-wide security. If macOS blocks the app, contact <a href="mailto:abeerporwal@gmail.com">abeerporwal@gmail.com</a> for a properly signed and notarized release.</p></div></li>
+            <li><span class="install-number">06</span><div><h3>Grant Accessibility only if you want automatic paste.</h3><p>In System Settings → Privacy &amp; Security → Accessibility, enable Clipped if needed. This optional permission lets Clipped invoke the destination app’s Paste command in supported apps.</p></div></li>
+            <li><span class="install-number">07</span><div><h3>Grant Input Monitoring only if you want Stack auto-advance.</h3><p>In System Settings → Privacy &amp; Security → Input Monitoring, enable Clipped if needed. It can help Paste Stack notice ⌘V and advance. If macOS shows a clipboard or pasteboard access prompt, review it and decide whether to allow it; clipboard access is needed for history capture.</p></div></li>
+            <li><span class="install-number">08</span><div><h3>Reopen Clipped if macOS asks, then verify access.</h3><p>After a permission change, quit and reopen Clipped if macOS requests it or the status does not update. In Clipped Settings → General, check the permission labels and resolve any remaining prompts there.</p></div></li>
+            <li><span class="install-number">09</span><div><h3>Open history and prepare a clip.</h3><p>Press ⌥⌘V or click the menu bar icon. Select a clip and choose Prepare, then press ⌘V in the destination. If you declined Accessibility or the app cannot paste directly, this manual ⌘V path remains available.</p></div></li>
+          </ol>
+          <div class="install-screens reveal" aria-label="Clipped setup and app screenshots">
+            <button type="button" data-gallery="10" aria-label="View the Clipped welcome screen"><img src="assets__screens__welcome.png" alt="Actual Clipped welcome screen with name, appearance and optional setup." loading="lazy" /><span>Welcome</span></button>
+            <button type="button" data-gallery="7" aria-label="View Clipped permission guidance"><img src="assets__screens__permissions.png" alt="Actual Clipped permissions explanation screen." loading="lazy" /><span>Permission guidance</span></button>
+            <button type="button" data-gallery="0" aria-label="View Clipped history"><img src="assets__screens__history.png" alt="Actual Clipped clipboard history view." loading="lazy" /><span>Clipboard history</span></button>
+            <button type="button" data-gallery="11" aria-label="View Paste Stack controls"><img src="assets__screens__stack-manual.png" alt="Actual Clipped Paste Stack controls with Next and Cancel." loading="lazy" /><span>Paste Stack</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="settings-guide section-space" id="settings" aria-labelledby="settings-title">
+        <div class="section-wrap">
+          <div class="section-heading settings-heading reveal">
+            <div><p class="eyebrow">Set up Clipped</p><h2 id="settings-title">Settings &amp;<br /><em>Configuration</em></h2></div>
+            <div class="settings-intro">
+              <p>Open Clipped and click the gear in the history window, or press <b>⌘,</b> while Clipped is active. The tabs below match Clipped 4.0.0.</p>
+              <a class="button button-dark" href="#playground" data-open-demo-settings="general">Try sample settings <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+
+          <div class="settings-access reveal">
+            <figure class="settings-access-photo">
+              <button type="button" class="settings-photo" data-gallery="13" aria-label="Enlarge the native Clipped Access screenshot">
+                <img src="assets__screens__configuration__access.png" width="575" height="538" alt="Clipped General settings scrolled to the Clipboard, Accessibility and Input Monitoring controls." loading="lazy" />
+              </button>
+              <figcaption>General → Access <span>Clipped 4.0.0 · sample profile</span></figcaption>
+              <p>The permissions in this guide belong to the desktop app. The interactive demo stores sample choices in your browser.</p>
+            </figure>
+
+            <ol class="settings-permission-list" aria-label="macOS permissions">
+              <li>
+                <span class="settings-number" aria-hidden="true">01</span>
+                <div>
+                  <h3>Accessibility</h3>
+                  <p class="settings-path">Apple menu → System Settings → Privacy &amp; Security → Accessibility</p>
+                  <ol>
+                    <li>Turn on <b>Clipped</b>. If it is missing, click <b>+</b> and choose Clipped from Applications.</li>
+                    <li>Reopen Clipped if prompted. Check <b>General → Access</b> for <b>Allowed</b>.</li>
+                  </ol>
+                  <p>Grant this optional permission to use direct paste in supported apps. <a href="https://support.apple.com/guide/mac-help/mh43185/mac">Apple’s Accessibility guide</a>.</p>
+                </div>
+              </li>
+              <li>
+                <span class="settings-number" aria-hidden="true">02</span>
+                <div>
+                  <h3>Input Monitoring</h3>
+                  <p class="settings-path">Apple menu → System Settings → Privacy &amp; Security → Input Monitoring</p>
+                  <ol>
+                    <li>Turn on <b>Clipped</b>. If a <b>+</b> button is available, use it to select the copy in Applications.</li>
+                    <li>Reopen if prompted and check <b>General → Access</b>. This permission helps Paste Stack advance after <b>⌘V</b>.</li>
+                  </ol>
+                  <p>Use <b>Next</b> after pasting if the stack stays on the current clip. <a href="https://support.apple.com/guide/mac-help/mchl4cedafb6/mac">Apple’s Input Monitoring guide</a>.</p>
+                </div>
+              </li>
+              <li>
+                <span class="settings-number" aria-hidden="true">03</span>
+                <div>
+                  <h3>Clipboard access</h3>
+                  <p class="settings-path">Apple menu → System Settings → Privacy &amp; Security → Paste from Other Apps</p>
+                  <ol>
+                    <li>In Clipped, enable <b>General → Monitor clipboard</b>. Copy a harmless sample and use <b>Check clipboard and save current copy</b> if macOS hasn’t asked for access yet.</li>
+                    <li>After macOS prompts, find <b>Clipped</b> in <b>Paste from Other Apps</b>, called <b>Pasteboard</b> on some versions, and choose <b>Allow</b> for history capture.</li>
+                  </ol>
+                  <p>The entry appears after a pasteboard access alert on macOS versions that provide this control. <a href="https://developer.apple.com/documentation/appkit/nspasteboard/accessbehavior-swift.enum/default">Apple’s pasteboard access documentation</a>.</p>
+                </div>
+              </li>
+            </ol>
+          </div>
+
+          <ol class="settings-option-grid" start="4" aria-label="Clipped settings">
+            <li class="settings-option reveal">
+              <p class="settings-tab">General</p>
+              <h3><span class="settings-number" aria-hidden="true">04</span> Automatic paste</h3>
+              <ol><li>Enable <b>Use the destination’s Paste command when permitted</b> after granting Accessibility.</li><li>Choose a clip and its format. In apps where direct paste is unavailable, switch to the destination and press <b>⌘V</b>.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">History window</p>
+              <h3><span class="settings-number" aria-hidden="true">05</span> Paste Stack</h3>
+              <ol><li>Click the stack icon or <b>⌘-click</b> clips in the order you want. Select two or more, then click <b>Start Stack</b>.</li><li>In the destination, press <b>⌘V</b> for each item. Follow the progress pill. If it stays on an item, click <b>Next</b> after pasting. Press <b>Esc</b> or use <b>Cancel</b> to stop.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">Shortcuts</p>
+              <h3><span class="settings-number" aria-hidden="true">06</span> Keyboard shortcuts</h3>
+              <ol><li>In <b>Shortcuts → Global shortcut</b>, pick <b>Modifiers</b> and <b>Key</b>, then click <b>Apply shortcut</b>. If the combination is unavailable, pick another. <b>Restore default</b> sets <b>⌥⌘V</b>.</li><li>In history, use <b>↑</b> and <b>↓</b> to select, <b>↩</b> to prepare, <b>⌘F</b> to search, and <b>⌘1–9</b> to prepare a visible result. Use <b>Tab</b> or <b>← →</b> to cycle paste formats.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">Appearance</p>
+              <h3><span class="settings-number" aria-hidden="true">07</span> Appearance</h3>
+              <ol><li>Choose <b>System</b>, <b>Light</b> or <b>Dark</b>. Toggle <b>Liquid Glass</b> for the system material where available.</li><li>Set the name in the greeting, pick <b>Panel size</b>, and use <b>Compact rows</b> or <b>Remember dragged position on each display</b> to adjust the window.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">General</p>
+              <h3><span class="settings-number" aria-hidden="true">08</span> Launch at login</h3>
+              <ol><li>Turn on <b>Launch at login</b> in <b>General</b>.</li><li>If approval is needed, click <b>Approve in Login Items</b> and review Clipped under <b>Apple menu → System Settings → General → Login Items &amp; Extensions</b>. <a href="https://support.apple.com/guide/mac-help/mh15189/mac">Apple’s Login Items guide</a>.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">Storage</p>
+              <h3><span class="settings-number" aria-hidden="true">09</span> Storage limits</h3>
+              <ol><li>Set <b>Unpinned entries</b>, <b>Keep unused clips</b> and <b>Clipboard payload</b>. New profiles start at 1,000 unpinned entries, 30 days and 128 MB. Existing preferences carry over.</li><li>Check the history count before lowering limits, which can remove older clips immediately. Pins and snippets survive expiration and count toward the 1,000 total. Individual copies are limited to 32 MB.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">Privacy</p>
+              <h3><span class="settings-number" aria-hidden="true">10</span> Privacy controls</h3>
+              <ol><li>Pause <b>Monitor clipboard</b> before copying sensitive material. Turn on <b>Skip likely API keys and passwords</b> for a local check on new text. It can miss secrets or skip ordinary text.</li><li>Use <b>Add application…</b> or <b>Remove</b> under <b>Excluded applications</b>. App attribution can be affected by fast switching or background copies.</li></ol>
+            </li>
+            <li class="settings-option reveal">
+              <p class="settings-tab">Storage and settings toolbar</p>
+              <h3><span class="settings-number" aria-hidden="true">11</span> Reset options</h3>
+              <ol><li><b>Clear unpinned history…</b> keeps pins and snippets. It empties the Mac clipboard if it matches an item being removed.</li><li><b>Clear all history and clipboard…</b> deletes the history, including pins and snippets, and empties the Mac clipboard.</li><li><b>Factory Reset…</b> also removes folders and resets your name, Clipped preferences and launch at login. It returns to Welcome and leaves the current Mac clipboard, Spotlight history and macOS access permissions in place.</li></ol>
+            </li>
+          </ol>
+
+          <div class="settings-library reveal" aria-labelledby="settings-screens-title">
+            <h3 id="settings-screens-title">See the settings tabs</h3>
+            <div class="settings-screen-grid">
+              <figure><button class="settings-photo" type="button" data-gallery="12" aria-label="Enlarge Clipped General settings"><img src="assets__screens__configuration__general.png" width="575" height="538" loading="lazy" alt="Native General tab with launch at login, monitor clipboard and direct paste controls." /></button><figcaption>General</figcaption></figure>
+              <figure><button class="settings-photo" type="button" data-gallery="14" aria-label="Enlarge Clipped Appearance settings"><img src="assets__screens__configuration__appearance.png" width="575" height="538" loading="lazy" alt="Native Appearance tab showing theme, glass, panel size and compact rows." /></button><figcaption>Appearance</figcaption></figure>
+              <figure><button class="settings-photo" type="button" data-gallery="15" aria-label="Enlarge Clipped Shortcuts settings"><img src="assets__screens__configuration__shortcuts.png" width="575" height="538" loading="lazy" alt="Native Shortcuts tab with modifier and key pickers and the keyboard reference." /></button><figcaption>Shortcuts</figcaption></figure>
+              <figure><button class="settings-photo" type="button" data-gallery="16" aria-label="Enlarge Clipped Storage settings"><img src="assets__screens__configuration__storage.png" width="575" height="538" loading="lazy" alt="Native Storage tab with capacity, age and payload settings and history removal controls." /></button><figcaption>Storage</figcaption></figure>
+              <figure><button class="settings-photo" type="button" data-gallery="17" aria-label="Enlarge Clipped Privacy settings"><img src="assets__screens__configuration__privacy.png" width="575" height="538" loading="lazy" alt="Native Privacy tab with monitoring, likely secret checks and a sample excluded application." /></button><figcaption>Privacy</figcaption></figure>
+              <figure><button class="settings-photo" type="button" data-gallery="18" aria-label="Enlarge Clipped About tab"><img src="assets__screens__configuration__about.png" width="575" height="538" loading="lazy" alt="Native About tab showing the Clipped icon and version 4.0.0." /></button><figcaption>About</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="troubleshoot-section section-space" id="troubleshooting" aria-labelledby="troubleshoot-title">
+        <div class="section-wrap troubleshoot-layout">
+          <div class="troubleshoot-intro reveal"><p class="eyebrow">A hand when it needs one</p><h2 id="troubleshoot-title">Good to know<br /><em>before you need it.</em></h2><p>Clipped’s controls reflect the permissions macOS reports. Here are the paths the app documents.</p><a class="text-link" href="#support">Still stuck? Contact support <span aria-hidden="true">↗</span></a></div>
+          <div class="faq-list reveal" data-reveal-delay="100">
+            <details><summary>Clipboard history is not updating <span></span></summary><div><p>Check that <b>Monitor clipboard</b> is on in Clipped. If macOS shows a clipboard or pasteboard access prompt, review it and choose whether to allow Clipped. Clipboard access is needed to capture history. Check Clipped Settings → General for the reported access status; the installer does not change permissions. Normal ⌘C and ⌘V still belong to macOS.</p></div></details>
+            <details><summary>The keyboard shortcut does not open Clipped <span></span></summary><div><p>The default is <b>⌥⌘V</b>. Check Settings → Shortcuts and make sure another app has not claimed the same combination. You can choose a different shortcut in Clipped.</p></div></details>
+            <details><summary>Direct paste does not work <span></span></summary><div><p>Direct paste is optional. Accessibility lets Clipped invoke the destination app’s Paste command in supported apps when the setting is enabled. Otherwise choose Prepare, switch to the destination, and press ⌘V yourself. Some apps still require manual paste.</p></div></details>
+            <details><summary>Paste Stack does not advance automatically <span></span></summary><div><p>Input Monitoring can let the stack observe ⌘V and Escape. If the queue stays still, use Next after each paste. Apps that preload the clipboard or request it after the key is released may need manual advancement.</p></div></details>
+            <details><summary>macOS asks about Accessibility or Input Monitoring <span></span></summary><div><p>Open Clipped Settings and choose Open beside the permission. In Privacy &amp; Security, enable Clipped. If it is missing, use + where available to choose the copy in Applications. Reopen Clipped if macOS prompts you to. Accessibility is optional for direct paste; Input Monitoring is optional for automatic Paste Stack advancement.</p></div></details>
+            <details><summary>Updating from an earlier Clipped build <span></span></summary><div><p>Quit the old copy first, then open the new DMG and move Clipped into Applications. Both versions use the same bundle identifier and data directory; run only one at a time. Keep a backup outside Applications. Older versions do not understand folders or snippets and may discard that newer metadata if they save the archive.</p></div></details>
+            <details><summary>Remove clipboard data or uninstall Clipped <span></span></summary><div><p>Before deleting the app, use Settings → Storage → Clear all history and clipboard, or Factory Reset, if you also want to remove folders and snippets. The history is stored locally at <code>~/Library/Application Support/local.clipboard.clip</code>. The app does not document uninstalling as a way to remove this data.</p></div></details>
+            <details><summary>What if macOS will not open the beta? <span></span></summary><div><p>The current beta DMG is locally ad-hoc signed and not notarized. macOS can block or warn about a build in that state. Do not disable Gatekeeper or system protections. Ask the maintainer for a Developer ID-signed and notarized release.</p></div></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="changelog-section section-space" id="changelog" aria-labelledby="changelog-title">
+        <div class="section-wrap">
+          <div class="section-heading reveal"><div><p class="eyebrow">Changelog</p><h2 id="changelog-title">The latest<br /><em>from the beta.</em></h2></div><p class="section-aside">Version details are tied to the current Clipped build. This release log is ready for future entries.</p></div>
+          <article class="release-card reveal"><div class="release-date"><span>DEC</span><b>29</b><small>2026</small></div><div class="release-body"><div class="release-heading"><div><span class="version-tag">v<span data-version>4.0.4</span></span><span class="beta-tag">BETA</span></div><span class="release-platform">macOS · Universal</span></div><h3>Clipped <span data-version>4.0.4</span></h3><p class="release-summary">The current full-access Clipped beta, available without activation.</p><div class="release-columns"><div><h4>Included</h4><ul><li>Up to 1,000 items for new profiles; saved history settings remain in effect.</li><li>Folders, named snippets, pins and searchable clipboard types.</li><li>Image OCR, rich-text choices and Paste Stack.</li><li>Local privacy controls, app exclusions and optional sensitive-text checks.</li></ul></div><div><h4>Known limits</h4><ul><li>Ad-hoc signed; not Developer ID signed or notarized.</li><li>Intel execution and older macOS behavior were not verified.</li><li>Live cross-app direct paste and physical global shortcuts were not verified in QA.</li></ul></div></div><a class="release-link" href="#download">See download details <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </section>
+
+      <section class="support-section section-space" id="support" aria-labelledby="support-title">
+        <div class="section-wrap support-layout">
+          <div class="support-copy reveal">
+            <p class="eyebrow">SUPPORT · CLIPPED BETA</p><h2 id="support-title">Talk to the<br /><em>person behind it.</em></h2>
+            <p>Questions, feedback or bug reports? Email me directly.</p>
+            <a class="support-email" href="mailto:abeerporwal@gmail.com">abeerporwal@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="download-section section-space" id="download" aria-labelledby="download-title">
+        <div class="download-frame section-wrap reveal">
+          <div class="download-art" aria-hidden="true"><span class="download-brand-mark"><i></i><i></i></span><span class="download-word">clipped<span>.</span></span><span class="download-shortcut">⌥⌘V</span></div>
+          <div class="download-copy"><p class="eyebrow"><span class="status-dot"></span> Clipped Beta · v<span data-version>4.0.4</span></p><h2 id="download-title">Keep the good<br /><em>copies close.</em></h2><p>Try the clipboard history built for the Mac you already use.</p><a class="button button-light button-large" data-download href="https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg" download>Download Clipped Beta <span aria-hidden="true">↗</span></a><span class="download-no-cost">Full-access beta. No activation required.</span></div>
+          <div class="download-details"><div><span>RELEASE</span><b data-release-date>December 29, 2026</b></div><div><span>REQUIRES</span><b>macOS 14 or later</b></div><div><span>ARCHITECTURE</span><b>Apple silicon + Intel</b></div><div><span>DISK IMAGE</span><b data-file-size>2.4 MB DMG</b></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-wrap footer-main"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i></span><span>clipped<span class="brand-period">.</span></span></a><p>The clipboard your Mac always deserved.</p><nav aria-label="Footer navigation"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#support">Support</a><a href="#settings">Settings</a><a href="#changelog">Changelog</a></nav><a class="footer-up" href="#top" aria-label="Back to top">↑</a></div>
+      <div class="section-wrap footer-bottom"><span>© 2026 Clipped Beta</span><span>Made for macOS. History stays on your Mac.</span><span>v4.0.4</span></div>
+    </footer>
+
+    <div class="gallery-modal" id="gallery-modal" hidden role="dialog" aria-modal="true" aria-label="Clipped screenshot gallery"><button class="modal-close" type="button" aria-label="Close screenshot viewer">×</button><button class="modal-prev" type="button" aria-label="Previous screenshot">←</button><div class="modal-content"><img id="modal-image" src="" alt="" /><div class="modal-caption"><span id="modal-count"></span><div><b id="modal-title"></b><small id="modal-description"></small></div><button class="modal-zoom" type="button" aria-pressed="false">Zoom</button></div></div><button class="modal-next" type="button" aria-label="Next screenshot">→</button></div>
+    <script src="app.js?v=4.0.4" defer></script>
+    <script src="clipped-demo.js?v=demo-features-5" defer></script>
+  </body>
+</html>
