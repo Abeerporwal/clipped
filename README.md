@@ -9,12 +9,15 @@ Clipped is a local clipboard manager with searchable history, rich/plain paste, 
 
 ## Installation
 
-Requires macOS 14 or newer. Open the DMG and drag Clipped into Applications. Follow the on-screen permission instructions. This is an ad-hoc signed, unnotarized beta; macOS may prevent launching it. Do not disable macOS security protections.
+Requires macOS 14 or newer. Open the DMG and drag Clipped into Applications. Follow the on-screen permission instructions. This is an ad-hoc signed, unnotarized beta; macOS may prevent launching it. 
 
 ## Privacy
 
-Clipboard history stays on your Mac; no account is required. Report bugs without posting clipboard contents or secrets.
+Clipboard history stays on your Mac; no account is required. Report bugs without posting clipboard contents or secrets and send to abeerporwal@gmail.com
 
 ## Website
 
 This static deployment includes the original product design and browser demo. GitHub Pages automatically publishes changes to the selected branch. DMGs are attached to versioned GitHub Releases.
+
+
+<img width="642" height="435" alt="image" src="https://github.com/user-attachments/assets/a28c6064-7f22-4733-b665-1900a0a5230c" />
