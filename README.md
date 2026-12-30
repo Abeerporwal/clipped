@@ -5,7 +5,10 @@ Clipped is a local clipboard manager with searchable history, rich/plain paste, 
 - [Product website](https://abeerporwal.github.io/clipped/)
 - [Clipped 4.0.4 beta release](https://github.com/Abeerporwal/clipped/releases/tag/v4.0.4)
 - [Download the DMG](https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg)
+- [Watch the official Clipped 5.0.2 preview trailer](https://github.com/Abeerporwal/clipped/releases/download/trailer-5.0.2-preview/Clipped-3D.mp4) · [Trailer release](https://github.com/Abeerporwal/clipped/releases/tag/trailer-5.0.2-preview)
 - [Report an issue](https://github.com/Abeerporwal/clipped/issues)
+
+> The trailer previews Clipped 5.0.2. The currently downloadable public beta remains **4.0.4**; newer features shown in the trailer are not included in that download.
 
 ## Installation
 
