@@ -1,10 +1,11 @@
 {
-  "version": "4.0.4",
-  "releaseDate": "December 29, 2026",
-  "downloadUrl": "https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg",
-  "downloadName": "Clipped-4.0.4.dmg",
-  "fileSize": "2.5 MB",
+  "version": "5.0.3",
+  "releaseDate": "December 31, 2026",
+  "downloadUrl": "https://github.com/Abeerporwal/clipped/releases/download/v5.0.3/Clipped-5.0.3.dmg",
+  "downloadName": "Clipped-5.0.3.dmg",
+  "fileSize": "3.1 MB",
   "minimumMacOS": "macOS 14 or later",
   "architectures": "Apple silicon + Intel",
-  "siteUrl": "https://abeerporwal.github.io/clipped/"
+  "siteUrl": "https://abeerporwal.github.io/clipped/",
+  "sha256": "021731e4272c67f7d11de70b701b67897c86e0e837ddabd89f2ff1e141046b1d"
 }

@@ -1,9 +1,9 @@
 const releaseFallback = {
-  version: '4.0.4',
-  releaseDate: 'December 29, 2026',
-  downloadUrl: 'https://github.com/Abeerporwal/clipped/releases/download/v4.0.4/Clipped-4.0.4.dmg',
-  downloadName: 'Clipped-4.0.4.dmg',
-  fileSize: '2.5 MB',
+  version: '5.0.3',
+  releaseDate: 'December 31, 2026',
+  downloadUrl: 'https://github.com/Abeerporwal/clipped/releases/download/v5.0.3/Clipped-5.0.3.dmg',
+  downloadName: 'Clipped-5.0.3.dmg',
+  fileSize: '3.1 MB',
   minimumMacOS: 'macOS 14 or later',
   architectures: 'Apple silicon + Intel',
   siteUrl: 'https://abeerporwal.github.io/clipped/'
@@ -45,8 +45,8 @@ async function readReleaseConfig() {
   currentRelease = release;
   document.querySelectorAll('[data-download]').forEach((link) => {
     link.href = release.downloadUrl;
-    link.download = release.downloadName || 'Clipped-4.0.4.dmg';
-    link.setAttribute('aria-label', `Download Clipped Beta ${release.version}`);
+    link.download = release.downloadName || 'Clipped-5.0.3.dmg';
+    link.setAttribute('aria-label', `Download Clipped test beta ${release.version}`);
   });
   document.querySelectorAll('[data-release-date]').forEach((node) => { node.textContent = release.releaseDate; });
   document.querySelectorAll('[data-file-size]').forEach((node) => { node.textContent = `${release.fileSize} DMG`; });
@@ -69,7 +69,7 @@ async function readReleaseConfig() {
   }
   document.querySelector('#report-version')?.setAttribute('value', release.version);
   if (document.querySelector('#report-version')) document.querySelector('#report-version').value = release.version;
-  document.querySelectorAll('.download-copy .eyebrow').forEach((node) => { node.innerHTML = `<span class="status-dot"></span> Clipped Beta · v${escapeHTML(release.version)}`; });
+  document.querySelectorAll('.download-copy .eyebrow').forEach((node) => { node.innerHTML = `<span class="status-dot"></span> Clipped Test Beta · v${escapeHTML(release.version)}`; });
   document.querySelectorAll('.download-details div:nth-child(2) b').forEach((node) => { node.textContent = release.minimumMacOS; });
   document.querySelectorAll('.download-details div:nth-child(3) b').forEach((node) => { node.textContent = release.architectures; });
 }
